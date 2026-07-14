@@ -1,0 +1,14 @@
+# CWRU raw data (large, download separately -- see src/download_data.py)
+cwru_extract/
+data_real/
+data/
+*.mat
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
